@@ -74,3 +74,18 @@ svg.mini{position:static;height:auto;aspect-ratio:320/315;max-height:240px}
 h3.big{font-size:30px;margin-bottom:12px}.alt{background:light-dark(#eaf1f4,#19252d)}
 .shot svg{position:static;height:auto;aspect-ratio:700/560}.shot{background:var(--street)}.feat .nums{margin-top:28px}
 @media(min-width:820px){.nums.four{grid-template-columns:repeat(4,minmax(0,1fr))}}.nums.four{margin-top:36px}
+:root{--milk:light-dark(#fff6e2,#e6d9bf);--coffee:light-dark(#d9b48a,#b08a62);--cuprim:light-dark(#fff,#c9d1d6);--tabletop:light-dark(#d9a877,#7a5a45);--wood2:light-dark(#b98455,#5f4535)}
+.num{font-family:"Barlow Semi Condensed",sans-serif;font-weight:700;fill:#18262f}
+.post-top h1{font-size:clamp(38px,4.3vw,54px);margin-top:20px}.post-top time{font-weight:500}
+.post{max-width:calc(700px + 2*max(5vw,16px));font-size:19px;line-height:1.6}.post>p,.post>ul{max-width:none}.post>*+p,.post>ul{margin-top:18px}.post h2{font-size:clamp(28px,3.4vw,36px);margin-top:52px}.post h2+p,.post h2+ul{margin-top:14px}
+.post ul{padding-left:22px;margin-bottom:0}.post li+li{margin-top:10px}.post .method{margin-top:52px;padding-top:24px;border-top:1px solid var(--rule);font-size:16px;color:var(--soft)}
+.oatchart{margin:24px 0 32px;background:light-dark(#eaf1f4,#19252d);padding:clamp(18px,3vw,30px);font-size:16px;line-height:1.4}.oatchart h3{margin-bottom:8px}.oatchart>p{color:var(--soft)}
+.oatchart svg{position:static;height:40px;overflow:visible}.oatchart circle{fill:light-dark(#8a9ba6,#7d909c)}.oatchart .win circle{fill:light-dark(#2f7d5c,#4fb389)}
+.oatchart .ax{stroke:var(--rule);stroke-width:1.5}.oatchart .av{stroke:var(--ink);stroke-width:3}
+.r{display:grid;grid-template-columns:172px minmax(0,1fr) 62px;align-items:center;gap:0 8px}.r b{font-weight:500}.r>span{text-align:right;font-weight:600}.r.win b,.r.win>span{font-weight:700}
+.axis{color:var(--soft);font-size:15px;margin-top:10px}.axis div{position:relative;height:24px}.axis div span{position:absolute;transform:translateX(-50%)}.axis i{font-style:normal;text-align:right}
+.key{display:flex;flex-wrap:wrap;gap:2px 18px;margin-top:12px;color:var(--soft);font-size:15px}.key span{display:flex;align-items:center;gap:6px}.oatchart .key svg{width:auto;height:30px;flex:none}
+.oatchart figcaption{margin-top:14px;color:var(--soft);font-size:15px}.oatchart details{margin-top:12px}.oatchart summary{cursor:pointer;color:var(--link);font-weight:500;padding-block:8px}
+.oatchart table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}.oatchart th,.oatchart td{padding:6px 4px;border-top:1px solid var(--rule);text-align:right;font-weight:400}.oatchart th:first-child{text-align:left}.oatchart thead th{border:0;color:var(--soft);vertical-align:bottom}
+@media(max-width:560px){.post{font-size:18px}.r{grid-template-columns:minmax(0,1fr) auto}.r b{grid-row:1}.r>span{grid-row:1;grid-column:2}.r svg,.axis div{grid-column:1/-1}.axis i{display:none}.oatchart table{font-size:14px}}
+svg.oatcrop{position:static;height:auto;aspect-ratio:4/3}.shot svg.oatcrop{aspect-ratio:4/3}.postcard h3{font-size:30px;margin-bottom:10px}.postcard h3 a{color:inherit}.postcard time{color:var(--soft)}.postcard p{margin-top:12px}
